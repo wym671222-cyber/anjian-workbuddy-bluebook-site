@@ -1,0 +1,17 @@
+# WorkBuddy 蓝皮书 · WorkBuddy Office Automation Playbook
+
+> 面向办公团队的中文 WorkBuddy 实践读本，涵盖会议纪要、公文、Skill、多 Agent 协作与自动化验收。WorkBuddy guide for office workflows and AI agents.
+
+## Documentation
+
+- [README](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/README.md)
+- [Agent guide](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/AGENTS.md)
+- [Project metadata](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/project.json)
+- [Live app](https://wym671222-cyber.github.io/anjian-workbuddy-bluebook-site/)
+
+## Entry points
+
+- [index.html](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/index.html) 首页和按办公任务划分的快捷入口
+- [reading-guide.html](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/reading-guide.html) 阅读路线与选章建议
+- [bluebook/index.html](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/bluebook/index.html) 蓝皮书目录
+- [sitemap.xml](https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site/blob/main/sitemap.xml) 已发布章节和规范页面的网址清单
