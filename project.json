@@ -5,7 +5,11 @@
   "description": "面向办公团队的中文 WorkBuddy 实践读本，涵盖会议纪要、公文、Skill、多 Agent 协作与自动化验收。WorkBuddy guide for office workflows and AI agents.",
   "summary": "从办公任务到 Skill、多 Agent 与自动化，整理为可阅读、可复现的实践读本。",
   "repository": "https://github.com/wym671222-cyber/anjian-workbuddy-bluebook-site",
-  "homepage": "https://wym671222-cyber.github.io/anjian-workbuddy-bluebook-site/",
+  "homepage": "https://aiross.wang/projects/workbuddy-bluebook",
+  "projectPage": "https://aiross.wang/projects/workbuddy-bluebook",
+  "liveDemo": "https://wym671222-cyber.github.io/anjian-workbuddy-bluebook-site/",
+  "example": "https://wym671222-cyber.github.io/anjian-workbuddy-bluebook-site/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2019%20%E7%AB%A0%20%E4%BC%9A%E8%AE%AE%E7%BB%93%E6%9D%9F%E4%B8%8D%E6%98%AF%E7%BB%88%E7%82%B9%EF%BC%8C%E5%B7%A5%E4%BD%9C%E6%89%8D%E5%88%9A%E5%88%9A%E5%BC%80%E5%A7%8B/",
+  "githubPages": "https://wym671222-cyber.github.io/anjian-workbuddy-bluebook-site/",
   "topics": [
     "workbuddy",
     "office-automation",
@@ -19,9 +23,9 @@
     "ross-explorations"
   ],
   "tasks": [
-    "刚开始用 WorkBuddy",
-    "需要交付会议纪要或公文",
-    "想把重复工作交给团队复用"
+    "让第一次尝试有结果",
+    "交接一份办公成果",
+    "把流程留给下一位同事"
   ],
   "queries": [
     "WorkBuddy 蓝皮书 办公实战 教程",
